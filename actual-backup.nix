@@ -4,12 +4,12 @@
   nodePackages,
   typescript ? nodePackages.typescript,
   nodejs,
-  version ? "26.11.0",
+  version ? "26.12.0",
   # Hash of the node_modules structure based on package-lock.json.
   # Ensures reproducible dependency fetching.
   # If dependencies change (package-lock.json updated), `nix build` will fail
   # with a hash mismatch, providing the correct hash to paste here.
-  npmDepsHash ? "sha256-KPY6PvNKHGAw5fx46TT14RUWjC8rpdCwbo1E0K5Y90I=",
+  npmDepsHash ? "sha256-bptR6X+5fSM3sRD0jx0b6FyQp8pGgrf2ciRbTI9Yt5Y=",
   # npmDepsHash ? lib.fakeHash,
   ...
 }:
